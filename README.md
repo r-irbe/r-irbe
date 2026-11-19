@@ -6,4 +6,5 @@ AI & Platform & Systems & Formal Verification Engineer — *Building fast, secur
 - [*`lean4-lsp-mcp`*](https://github.com/r-irbe/lean4-lsp-mcp) Give AI agents instant Lean 4 proof goals, offline navigation, and automatic counterexample checks
 - [*`proof-skills`*](https://github.com/r-irbe/proof-skills) Teach any coding agent modern Lean 4 & Mathlib4 tactics and enforce zero-`sorry`, zero-custom-axiom quality gates.
 - [*`queue-reactive-book`*](https://github.com/r-irbe/queue-reactive-book) Measure how order-entry latency trades off against spread capture and adverse selection in electronic markets. *Now private repo*.
+
 [LinkedIn](https://linkedin.com/in/raduirbe)
